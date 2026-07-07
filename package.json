@@ -1,0 +1,12 @@
+{
+  "name": "hierros-beto",
+  "version": "1.0.0",
+  "description": "Sitio web de Hierros Beto",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx lite-server"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}

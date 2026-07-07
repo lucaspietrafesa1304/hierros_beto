@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hierros Beto - Materiales de Construcción en Mendoza</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800&family=Inter:wght@400&family=JetBrains+Mono:wght@500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#e2bfb2",
+                        "on-tertiary-container": "#3e2400",
+                        "on-background": "#e5e1e5",
+                        "surface-tint": "#ffb599",
+                        "on-secondary": "#68000d",
+                        "on-error": "#690005",
+                        "outline": "#a98a7e",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed": "#410005",
+                        "surface": "#141316",
+                        "on-surface": "#e5e1e5",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "secondary-fixed": "#ffdad7",
+                        "inverse-on-surface": "#313033",
+                        "surface-bright": "#3a393c",
+                        "secondary-container": "#9b0019",
+                        "tertiary": "#ffb95f",
+                        "surface-container": "#201f22",
+                        "on-primary-container": "#4f1700",
+                        "surface-light-grey": "#F5F5F5",
+                        "surface-charcoal": "#3A3A3A",
+                        "on-tertiary": "#472a00",
+                        "on-tertiary-fixed": "#2a1700",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-container-high": "#2b292c",
+                        "on-secondary-container": "#ffa39e",
+                        "outline-variant": "#5a4138",
+                        "surface-variant": "#353437",
+                        "surface-container-low": "#1c1b1e",
+                        "primary-fixed": "#ffdbce",
+                        "secondary": "#ffb3af",
+                        "primary-container": "#f66018",
+                        "tertiary-fixed": "#ffddb8",
+                        "background": "#141316",
+                        "border-steel": "#4A4A4A",
+                        "surface-dim": "#141316",
+                        "on-secondary-fixed-variant": "#930017",
+                        "primary": "#ffb599",
+                        "primary-fixed-dim": "#ffb599",
+                        "on-primary-fixed-variant": "#7f2b00",
+                        "secondary-fixed-dim": "#ffb3af",
+                        "on-primary": "#5a1c00",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#0e0e11",
+                        "inverse-surface": "#e5e1e5",
+                        "on-primary-fixed": "#370e00",
+                        "surface-container-highest": "#353437",
+                        "tertiary-container": "#ca8100",
+                        "pure-black": "#000000",
+                        "on-error-container": "#ffdad6",
+                        "inverse-primary": "#a73a00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "section-gap": "80px",
+                        "margin-mobile": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Hanken Grotesk"],
+                        "technical-data": ["JetBrains Mono"],
+                        "body-lg": ["Inter"],
+                        "label-caps": ["JetBrains Mono"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "title-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "technical-data": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- 1. FIXED HEADER -->
+<header class="bg-surface dark:bg-surface fixed top-0 w-full z-50 border-b border-border-steel shadow-[4px_4px_0px_rgba(0,0,0,0.5)]">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-[1280px] mx-auto">
+<div class="flex items-center gap-4">
+<button class="md:hidden text-primary dark:text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="flex items-center gap-2 text-primary dark:text-primary">
+<span class="material-symbols-outlined text-3xl">foundation</span>
+<span class="font-display-lg text-display-lg font-black text-primary uppercase tracking-tighter hidden md:block">HIERROS BETO</span>
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-black text-primary uppercase tracking-tighter md:hidden">HIERROS BETO</span>
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-8 font-label-caps text-label-caps">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 active:translate-y-1 active:shadow-none" href="#inicio">Inicio</a>
+<a class="text-on-surface hover:text-primary transition-colors duration-200 active:translate-y-1 active:shadow-none" href="#nosotros">Nosotros</a>
+<a class="text-on-surface hover:text-primary transition-colors duration-200 active:translate-y-1 active:shadow-none" href="#productos">Productos</a>
+<a class="text-on-surface hover:text-primary transition-colors duration-200 active:translate-y-1 active:shadow-none" href="#trabajos">Trabajos</a>
+<a class="text-on-surface hover:text-primary transition-colors duration-200 active:translate-y-1 active:shadow-none" href="#contacto">Contacto</a>
+</nav>
+<button class="bg-[#EA580C] text-pure-black font-label-caps text-label-caps uppercase px-6 py-3 font-bold hover:bg-[#ff7b33] transition-all duration-300 shadow-[2px_2px_0px_#1F1E21] hover:shadow-[4px_4px_0px_#1F1E21] active:translate-y-1 active:shadow-none rounded-DEFAULT">
+                PEDIR PRESUPUESTO
+            </button>
+</div>
+</header>
+<!-- MOBILE DRAWER (Hidden by default) -->
+<div class="fixed inset-0 z-[60] bg-pure-black/80 hidden" id="mobile-drawer">
+<div class="bg-surface-container dark:bg-surface-container h-full w-80 border-r border-border-steel flex flex-col py-8 transform transition-transform duration-300 -translate-x-full" id="drawer-content">
+<div class="px-6 pb-8 border-b border-border-steel mb-4 flex justify-between items-center">
+<span class="font-headline-lg text-headline-lg text-primary font-bold">HIERROS BETO</span>
+<button class="text-on-surface-variant p-2" id="close-drawer"><span class="material-symbols-outlined">close</span></button>
+</div>
+<nav class="flex flex-col gap-2 px-4 font-label-caps text-label-caps">
+<a class="flex items-center gap-4 px-4 py-3 bg-primary text-on-primary font-bold rounded-DEFAULT" href="#inicio">
+<span class="material-symbols-outlined">home</span>Inicio
+                </a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-DEFAULT transition-colors" href="#nosotros">
+<span class="material-symbols-outlined">business</span>Nosotros
+                </a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-DEFAULT transition-colors" href="#productos">
+<span class="material-symbols-outlined">precision_manufacturing</span>Productos
+                </a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-DEFAULT transition-colors" href="#trabajos">
+<span class="material-symbols-outlined">construction</span>Trabajos
+                </a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-DEFAULT transition-colors" href="#contacto">
+<span class="material-symbols-outlined">contact_support</span>Contacto
+                </a>
+</nav>
+</div>
+</div>
+<main class="flex-grow pt-20">
+<!-- 2. HERO -->
+<section class="relative min-h-[80vh] flex items-center border-b border-border-steel" id="inicio">
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full opacity-40" data-alt="A sprawling, dimly lit metallurgical warehouse interior. Giant steel beams and rolls of heavy construction materials are stacked perfectly. Harsh, directional orange industrial lighting cuts through the shadows, highlighting the rugged textures of the metal. The mood is powerful, precise, and professional, embodying structural strength." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDgNqJ4pfQk7P7o-eGAQZZcmNN4MCQ68K_wVbdJH8R1uRnuHXIUSahnke4R_GykG4dDXig8SwxDA6Pxkaluva5ce4sfSEOXw6jFlohmBKwABqIAgX06mM4a4yguMq4IGHTj714KgFI6WA8wBM7RThZaBPJicXcnH5z18QpKfMY2rZ1ugiQcu4JoPjwY-4XhHiT3_I2bLDevoVl6kp9AfuWc9GkzinjxReS8Rqf09_8wicMWji52IOpkxQ')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-surface to-surface/20"></div>
+</div>
+<div class="relative z-10 w-full max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="max-w-3xl">
+<h1 class="font-display-lg text-display-lg font-black text-on-background mb-6 uppercase tracking-tighter leading-tight shadow-sm">
+                        Materiales de construcción con <span class="text-primary-container">entrega inmediata</span> en Mendoza
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl border-l-4 border-primary-container pl-4">
+                        Más de 50 años de trayectoria garantizando solidez en cada obra. Provisión integral para proyectos civiles e industriales con precisión milimétrica.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-[#EA580C] text-pure-black font-label-caps text-label-caps uppercase px-8 py-4 font-bold hover:bg-[#ff7b33] transition-all duration-300 shadow-[4px_4px_0px_#1F1E21] hover:shadow-[6px_6px_0px_#1F1E21] active:translate-y-1 active:shadow-[2px_2px_0px_#1F1E21] rounded-DEFAULT text-center">
+                            Solicitar presupuesto
+                        </button>
+<button class="border border-border-steel text-on-background font-label-caps text-label-caps uppercase px-8 py-4 font-bold hover:bg-surface-charcoal transition-all duration-300 rounded-DEFAULT text-center flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">menu_book</span> Ver catálogo
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. TRUST BAR -->
+<section class="bg-surface-container border-b border-border-steel py-8">
+<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 font-technical-data text-technical-data text-on-surface-variant">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="uppercase tracking-wider">+50 años de trayectoria</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+<span class="uppercase tracking-wider">Entrega inmediata</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">support_agent</span>
+<span class="uppercase tracking-wider">Atención personalizada</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="uppercase tracking-wider">Envíos a domicilio</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 13. FOOTER -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full py-section-gap border-t-2 border-border-steel text-on-surface-variant font-body-md">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-[1280px] mx-auto">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+<span class="font-title-md text-title-md text-primary font-bold uppercase">HIERROS BETO</span>
+<p class="text-sm">Líder en Siderurgia y Materiales de Construcción en Mendoza.</p>
+</div>
+<div class="col-span-1 md:col-span-2 flex flex-col gap-4">
+<span class="font-label-caps text-label-caps uppercase text-on-background">Navegación</span>
+<div class="grid grid-cols-2 gap-2">
+<a class="hover:text-primary transition-colors" href="#inicio">Inicio</a>
+<a class="hover:text-primary transition-colors" href="#nosotros">Nosotros</a>
+<a class="hover:text-primary transition-colors" href="#productos">Productos</a>
+<a class="hover:text-primary transition-colors" href="#trabajos">Trabajos</a>
+<a class="hover:text-primary transition-colors" href="#contacto">Contacto</a>
+<a class="hover:text-primary transition-colors" href="#">Aviso Legal</a>
+</div>
+</div>
+<div class="col-span-1 flex flex-col gap-4 border-l border-border-steel pl-gutter">
+<div class="bg-surface-charcoal p-4 rounded-DEFAULT border border-error-container">
+<div class="flex items-center gap-2 text-error mb-2">
+<span class="material-symbols-outlined">warning</span>
+<span class="font-label-caps text-label-caps font-bold">Atención</span>
+</div>
+<p class="text-sm text-on-surface">No realizamos ventas por medios digitales, cuidado con cuentas falsas.</p>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-border-steel text-center px-margin-desktop">
+<p class="text-sm">© 2024 Hierros Beto - Líder en Siderurgia. Todos los derechos reservados.</p>
+</div>
+</footer>
+</main>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 right-8 z-50 bg-[#25D366] text-pure-black p-4 rounded-full shadow-[4px_4px_0px_rgba(0,0,0,0.8)] hover:scale-110 transition-transform flex items-center justify-center" href="#">
+<span class="material-symbols-outlined text-3xl">chat</span>
+</a>
+<script>
+        // Simple drawer logic
+        const menuBtn = document.querySelector('header button');
+        const drawer = document.getElementById('mobile-drawer');
+        const drawerContent = document.getElementById('drawer-content');
+        const closeBtn = document.getElementById('close-drawer');
+
+        menuBtn.addEventListener('click', () => {
+            drawer.classList.remove('hidden');
+            setTimeout(() => drawerContent.classList.remove('-translate-x-full'), 10);
+        });
+
+        closeBtn.addEventListener('click', () => {
+            drawerContent.classList.add('-translate-x-full');
+            setTimeout(() => drawer.classList.add('hidden'), 300);
+        });
+    </script>
+</body></html>
