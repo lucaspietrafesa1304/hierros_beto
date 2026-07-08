@@ -18,21 +18,57 @@
             theme: {
                 extend: {
                     "colors": {
-                        "on-surface-variant": "#d4d4d8", /* zinc-300 */
-                        "on-background": "#f4f4f5", /* zinc-100 */
-                        "surface-tint": "#0ea5e9", /* sky-500 */
-                        "surface": "#0F0F12", /* dark base */
-                        "on-surface": "#f4f4f5",
-                        "surface-bright": "#27272A", /* zinc-800 */
-                        "surface-container": "#18181B", /* zinc-900 */
-                        "surface-charcoal": "#27272A",
-                        "surface-container-high": "#27272A",
-                        "surface-variant": "#3F3F46", /* zinc-700 */
-                        "surface-container-low": "#18181B",
-                        "background": "#0F0F12",
-                        "border-steel": "#3F3F46", /* zinc-700 */
+                        "on-surface-variant": "#e2bfb2",
+                        "on-tertiary-container": "#3e2400",
+                        "on-background": "#e5e1e5",
+                        "surface-tint": "#ffb599",
+                        "on-secondary": "#68000d",
+                        "on-error": "#690005",
+                        "outline": "#a98a7e",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed": "#410005",
+                        "surface": "#141316",
+                        "on-surface": "#e5e1e5",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "secondary-fixed": "#ffdad7",
+                        "inverse-on-surface": "#313033",
+                        "surface-bright": "#3a393c",
+                        "secondary-container": "#9b0019",
+                        "tertiary": "#ffb95f",
+                        "surface-container": "#201f22",
+                        "on-primary-container": "#4f1700",
+                        "surface-light-grey": "#F5F5F5",
+                        "surface-charcoal": "#3A3A3A",
+                        "on-tertiary": "#472a00",
+                        "on-tertiary-fixed": "#2a1700",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-container-high": "#2b292c",
+                        "on-secondary-container": "#ffa39e",
+                        "outline-variant": "#5a4138",
+                        "surface-variant": "#353437",
+                        "surface-container-low": "#1c1b1e",
+                        "primary-fixed": "#ffdbce",
+                        "secondary": "#ffb3af",
+                        "primary-container": "#f66018",
+                        "tertiary-fixed": "#ffddb8",
+                        "background": "#141316",
+                        "border-steel": "#4A4A4A",
+                        "surface-dim": "#141316",
+                        "on-secondary-fixed-variant": "#930017",
+                        "primary": "#ffb599",
+                        "primary-fixed-dim": "#ffb599",
+                        "on-primary-fixed-variant": "#7f2b00",
+                        "secondary-fixed-dim": "#ffb3af",
+                        "on-primary": "#5a1c00",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#0e0e11",
+                        "inverse-surface": "#e5e1e5",
+                        "on-primary-fixed": "#370e00",
+                        "surface-container-highest": "#353437",
+                        "tertiary-container": "#ca8100",
                         "pure-black": "#000000",
-                        "sky-steel": "#0ea5e9" /* sky-500 */
+                        "on-error-container": "#ffdad6",
+                        "inverse-primary": "#a73a00"
                     },
                     "borderRadius": {
                         "DEFAULT": "0.125rem",
@@ -75,61 +111,57 @@
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
         }
-        /* Custom scrollbar for modern steel blue theme */
+        /* Custom scrollbar for raw industrial theme */
         ::-webkit-scrollbar {
             width: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #0F0F12;
+            background: #141316;
         }
         ::-webkit-scrollbar-thumb {
-            background: #3F3F46;
-            border-radius: 4px;
+            background: #4A4A4A;
+            border-radius: 2px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #0ea5e9;
-        }
-        /* Custom style transitions */
-        .modal-transition {
-            transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+            background: #EA580C;
         }
     </style>
 </head>
 <body class="bg-background text-on-background font-body-md min-h-screen flex flex-col antialiased">
 
     <!-- 1. FIXED HEADER -->
-    <header class="bg-surface-container fixed top-0 w-full z-50 border-b border-border-steel shadow-[4px_4px_0px_rgba(0,0,0,0.6)]">
+    <header class="bg-surface fixed top-0 w-full z-50 border-b border-border-steel shadow-[4px_4px_0px_rgba(0,0,0,0.5)]">
         <div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto">
             <div class="flex items-center gap-4">
-                <button class="md:hidden text-[#0ea5e9]" id="open-drawer-btn" aria-label="Abrir Menú">
+                <button class="md:hidden text-primary" id="open-drawer-btn" aria-label="Abrir Menú">
                     <span class="material-symbols-outlined text-3xl">menu</span>
                 </button>
-                <div class="flex items-center gap-2 text-[#0ea5e9]">
-                    <span class="material-symbols-outlined text-3xl">precision_manufacturing</span>
-                    <span class="font-display-lg text-2xl md:text-3xl font-black text-on-background uppercase tracking-tighter block">PLECORMET <span class="text-[#0ea5e9]">SA</span></span>
+                <div class="flex items-center gap-2 text-primary">
+                    <span class="material-symbols-outlined text-3xl text-[#EA580C]">precision_manufacturing</span>
+                    <span class="font-display-lg text-2xl md:text-3xl font-black text-primary uppercase tracking-tighter block">PLECORMET <span class="text-[#EA580C]">SA</span></span>
                 </div>
             </div>
             <nav class="hidden md:flex items-center gap-8 font-label-caps text-label-caps text-sm">
-                <a class="text-[#0ea5e9] font-bold border-b-2 border-[#0ea5e9] pb-1" href="#inicio">Inicio</a>
-                <a class="text-on-surface hover:text-[#0ea5e9] transition-colors duration-200" href="#nosotros">Nosotros</a>
+                <a class="text-primary font-bold border-b-2 border-[#EA580C] pb-1" href="#inicio">Inicio</a>
+                <a class="text-on-surface hover:text-[#EA580C] transition-colors duration-200" href="#nosotros">Nosotros</a>
                 
                 <!-- Dropdown de Productos -->
                 <div class="relative group">
-                    <button class="text-on-surface hover:text-[#0ea5e9] transition-colors duration-200 flex items-center gap-1">
+                    <button class="text-on-surface hover:text-[#EA580C] transition-colors duration-200 flex items-center gap-1">
                         Sectores <span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
                     </button>
                     <div class="absolute top-full left-0 mt-2 w-48 bg-surface-container-high border border-border-steel rounded-lg shadow-xl hidden group-hover:block z-50">
-                        <a href="#sectores" onclick="openSectorModal('metalurgico')" class="block px-4 py-3 text-xs uppercase hover:bg-[#0ea5e9] hover:text-pure-black transition-colors rounded-t-lg">Metalúrgico</a>
-                        <a href="#sectores" onclick="openSectorModal('aluminio')" class="block px-4 py-3 text-xs uppercase hover:bg-[#0ea5e9] hover:text-pure-black transition-colors rounded-b-lg">Aluminio</a>
+                        <a href="#sectores" onclick="openSectorModal('metalurgico')" class="block px-4 py-3 text-xs uppercase hover:bg-[#EA580C] hover:text-pure-black transition-colors rounded-t-lg">Metalúrgico</a>
+                        <a href="#sectores" onclick="openSectorModal('aluminio')" class="block px-4 py-3 text-xs uppercase hover:bg-[#EA580C] hover:text-pure-black transition-colors rounded-b-lg">Aluminio</a>
                     </div>
                 </div>
 
-                <a class="text-on-surface hover:text-[#0ea5e9] transition-colors duration-200" href="#trabajos">Trabajos</a>
-                <a class="text-on-surface hover:text-[#0ea5e9] transition-colors duration-200" href="#testimonios">Testimonios</a>
-                <a class="text-on-surface hover:text-[#0ea5e9] transition-colors duration-200" href="#faq">Preguntas</a>
-                <a class="text-on-surface hover:text-[#0ea5e9] transition-colors duration-200" href="#contacto">Contacto</a>
+                <a class="text-on-surface hover:text-[#EA580C] transition-colors duration-200" href="#trabajos">Trabajos</a>
+                <a class="text-on-surface hover:text-[#EA580C] transition-colors duration-200" href="#testimonios">Testimonios</a>
+                <a class="text-on-surface hover:text-[#EA580C] transition-colors duration-200" href="#faq">Preguntas</a>
+                <a class="text-on-surface hover:text-[#EA580C] transition-colors duration-200" href="#contacto">Contacto</a>
             </nav>
-            <a href="#contacto" class="bg-[#0ea5e9] text-pure-black font-label-caps text-xs uppercase px-4 md:px-6 py-3 font-bold hover:bg-[#38bdf8] transition-all duration-300 shadow-[2px_2px_0px_#27272A] hover:shadow-[4px_4px_0px_#27272A] active:translate-y-1 active:shadow-none rounded-lg text-center">
+            <a href="#contacto" class="bg-[#EA580C] text-pure-black font-label-caps text-xs uppercase px-4 md:px-6 py-3 font-bold hover:bg-[#ff7b33] transition-all duration-300 shadow-[2px_2px_0px_#1F1E21] hover:shadow-[4px_4px_0px_#1F1E21] active:translate-y-1 active:shadow-none rounded-lg text-center font-bold">
                 PRESUPUESTO
             </a>
         </div>
@@ -139,11 +171,11 @@
     <div class="fixed inset-0 z-[60] bg-pure-black/80 hidden" id="mobile-drawer">
         <div class="bg-surface-container h-full w-80 border-r border-border-steel flex flex-col py-8 transform transition-transform duration-300 -translate-x-full" id="drawer-content">
             <div class="px-6 pb-8 border-b border-border-steel mb-4 flex justify-between items-center">
-                <span class="font-headline-lg text-headline-lg text-[#0ea5e9] font-bold">PLECORMET SA</span>
+                <span class="font-headline-lg text-headline-lg text-[#EA580C] font-bold">PLECORMET SA</span>
                 <button class="text-on-surface-variant p-2" id="close-drawer"><span class="material-symbols-outlined">close</span></button>
             </div>
             <nav class="flex flex-col gap-2 px-4 font-label-caps text-label-caps">
-                <a class="flex items-center gap-4 px-4 py-3 bg-[#0ea5e9] text-pure-black font-bold rounded-lg" href="#inicio">
+                <a class="flex items-center gap-4 px-4 py-3 bg-[#EA580C] text-pure-black font-bold rounded-lg" href="#inicio">
                     <span class="material-symbols-outlined">home</span>Inicio
                 </a>
                 <a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-lg transition-colors" href="#nosotros">
@@ -177,23 +209,23 @@
         <!-- 2. HERO -->
         <section class="relative min-h-[85vh] flex items-center border-b border-border-steel" id="inicio">
             <div class="absolute inset-0 z-0">
-                <!-- Fallback high-quality Unsplash image for premium aluminum and iron works -->
-                <div class="bg-cover bg-center w-full h-full opacity-35" style="background-image: url('https://images.unsplash.com/photo-1513828729020-fbc100109d75?auto=format&fit=crop&w=1920&q=80')"></div>
+                <!-- Use the welding image Unsplash ID 1504307651254-35680f356dfd requested by the user -->
+                <div class="bg-cover bg-center w-full h-full opacity-40" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=80')"></div>
                 <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/90 to-transparent"></div>
             </div>
             <div class="relative z-10 w-full max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop py-20">
                 <div class="max-w-3xl">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container border border-border-steel rounded-full mb-6 font-label-caps text-xs text-[#0ea5e9]">
-                        <span class="w-2 h-2 rounded-full bg-[#0ea5e9] animate-pulse"></span> PRECISIÓN METALÚRGICA DESDE MENDOZA
+                    <div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container border border-border-steel rounded-full mb-6 font-label-caps text-xs text-[#EA580C]">
+                        <span class="w-2 h-2 rounded-full bg-[#EA580C] animate-pulse"></span> PRECISIÓN METALÚRGICA DESDE MENDOZA
                     </div>
                     <h1 class="font-display-lg text-4xl md:text-5xl lg:text-6xl font-black text-on-background mb-6 uppercase tracking-tighter leading-tight">
-                        Más de <span class="text-[#0ea5e9]">25 años</span> de trayectoria en carpintería de aluminio y metálica
+                        Más de <span class="text-primary-container">25 años</span> de trayectoria en carpintería de aluminio y metálica
                     </h1>
-                    <p class="font-body-lg text-lg md:text-xl text-on-surface-variant mb-10 max-w-2xl border-l-4 border-[#0ea5e9] pl-4">
+                    <p class="font-body-lg text-lg md:text-xl text-on-surface-variant mb-10 max-w-2xl border-l-4 border-primary-container pl-4">
                         Calidad de vanguardia en carpintería artística, comercial e industrial. Equipamiento tecnológico y logística propia para toda la región.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="#contacto" class="bg-[#0ea5e9] text-pure-black font-label-caps uppercase px-8 py-4 font-bold hover:bg-[#38bdf8] transition-all duration-300 shadow-[4px_4px_0px_#27272A] hover:shadow-[6px_6px_0px_#27272A] active:translate-y-1 active:shadow-[2px_2px_0px_#27272A] rounded-lg text-center block">
+                        <a href="#contacto" class="bg-[#EA580C] text-pure-black font-label-caps uppercase px-8 py-4 font-bold hover:bg-[#ff7b33] transition-all duration-300 shadow-[4px_4px_0px_#1F1E21] hover:shadow-[6px_6px_0px_#1F1E21] active:translate-y-1 active:shadow-[2px_2px_0px_#1F1E21] rounded-lg text-center block">
                             Solicitar presupuesto
                         </a>
                         <a href="#trabajos" class="border border-border-steel text-on-background font-label-caps uppercase px-8 py-4 font-bold hover:bg-surface-charcoal transition-all duration-300 rounded-lg text-center flex items-center justify-center gap-2">
@@ -209,19 +241,19 @@
             <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop">
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 font-technical-data text-xs text-on-surface-variant">
                     <div class="flex items-center gap-3">
-                        <span class="material-symbols-outlined text-[#0ea5e9]" style="font-variation-settings: 'FILL' 1;">verified</span>
+                        <span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">verified</span>
                         <span class="uppercase tracking-wider font-bold">+25 AÑOS DE TRAYECTORIA</span>
                     </div>
                     <div class="flex items-center gap-3">
-                        <span class="material-symbols-outlined text-[#0ea5e9]" style="font-variation-settings: 'FILL' 1;">hardware</span>
+                        <span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">hardware</span>
                         <span class="uppercase tracking-wider font-bold">TECNOLOGÍA DE AVANZADA</span>
                     </div>
                     <div class="flex items-center gap-3">
-                        <span class="material-symbols-outlined text-[#0ea5e9]" style="font-variation-settings: 'FILL' 1;">engineering</span>
+                        <span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">engineering</span>
                         <span class="uppercase tracking-wider font-bold">MANO DE OBRA ESPECIALIZADA</span>
                     </div>
                     <div class="flex items-center gap-3">
-                        <span class="material-symbols-outlined text-[#0ea5e9]" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+                        <span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
                         <span class="uppercase tracking-wider font-bold">LOGÍSTICA CON CAMIÓN PROPIO</span>
                     </div>
                 </div>
@@ -233,22 +265,22 @@
             <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop">
                 
                 <div class="flex flex-col gap-4 mb-16 text-center">
-                    <span class="font-label-caps text-[#0ea5e9] uppercase tracking-widest text-xs font-bold">CONOCÉ NUESTRA EMPRESA</span>
+                    <span class="font-label-caps text-[#EA580C] uppercase tracking-widest text-xs font-bold">CONOCÉ NUESTRA EMPRESA</span>
                     <h2 class="font-headline-lg text-3xl md:text-4xl font-black text-on-background uppercase tracking-tighter">
                         RESPALDANDO TUS PROYECTOS CON SOLIDEZ
                     </h2>
-                    <div class="h-1 w-20 bg-[#0ea5e9] mx-auto"></div>
+                    <div class="h-1 w-20 bg-[#EA580C] mx-auto"></div>
                 </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
                     
                     <!-- Box 1: La Empresa -->
                     <div class="bg-surface-container border border-border-steel rounded-lg shadow-[6px_6px_0px_rgba(0,0,0,0.5)] overflow-hidden flex flex-col md:flex-row">
-                        <div class="md:w-1/2 h-64 md:h-auto overflow-hidden">
+                        <div class="md:w-1/2 h-64 md:h-auto overflow-hidden bg-pure-black">
                             <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=600&q=80" alt="Planta Industrial Plecormet" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-700"/>
                         </div>
                         <div class="p-8 md:w-1/2 flex flex-col justify-center gap-4">
-                            <div class="flex items-center gap-2 text-[#0ea5e9]">
+                            <div class="flex items-center gap-2 text-[#EA580C]">
                                 <span class="material-symbols-outlined">precision_manufacturing</span>
                                 <h3 class="font-title-md text-lg font-bold uppercase tracking-tight">La Empresa</h3>
                             </div>
@@ -263,11 +295,11 @@
 
                     <!-- Box 2: Logística -->
                     <div class="bg-surface-container border border-border-steel rounded-lg shadow-[6px_6px_0px_rgba(0,0,0,0.5)] overflow-hidden flex flex-col md:flex-row">
-                        <div class="md:w-1/2 h-64 md:h-auto overflow-hidden">
+                        <div class="md:w-1/2 h-64 md:h-auto overflow-hidden bg-pure-black">
                             <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=600&q=80" alt="Camión y Distribución Plecormet" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-700"/>
                         </div>
                         <div class="p-8 md:w-1/2 flex flex-col justify-center gap-4">
-                            <div class="flex items-center gap-2 text-[#0ea5e9]">
+                            <div class="flex items-center gap-2 text-[#EA580C]">
                                 <span class="material-symbols-outlined">local_shipping</span>
                                 <h3 class="font-title-md text-lg font-bold uppercase tracking-tight">Logística</h3>
                             </div>
@@ -289,22 +321,22 @@
             <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop">
                 
                 <div class="flex flex-col gap-4 mb-16 text-center">
-                    <span class="font-label-caps text-[#0ea5e9] uppercase tracking-widest text-xs font-bold">NUESTROS SECTORES</span>
+                    <span class="font-label-caps text-[#EA580C] uppercase tracking-widest text-xs font-bold">NUESTROS SECTORES</span>
                     <h2 class="font-headline-lg text-3xl md:text-4xl font-black text-on-background uppercase tracking-tighter">
                         SOLUCIONES A TU MEDIDA
                     </h2>
                     <p class="text-sm text-on-surface-variant max-w-2xl mx-auto">Seleccioná un sector para conocer en detalle nuestra amplia variedad de productos y especificaciones técnicas.</p>
-                    <div class="h-1 w-20 bg-[#0ea5e9] mx-auto"></div>
+                    <div class="h-1 w-20 bg-[#EA580C] mx-auto"></div>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                     
                     <!-- Card 1: Sector Metalúrgico -->
-                    <div class="bg-surface-charcoal border border-border-steel rounded-lg overflow-hidden flex flex-col justify-between shadow-[6px_6px_0px_rgba(0,0,0,0.5)] group hover:border-[#0ea5e9] transition-colors duration-300">
+                    <div class="bg-surface-charcoal border border-border-steel rounded-lg overflow-hidden flex flex-col justify-between shadow-[6px_6px_0px_rgba(0,0,0,0.5)] group hover:border-[#EA580C] transition-colors duration-300">
                         <div class="h-64 overflow-hidden relative">
                             <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80" alt="Carpintería Metálica" class="w-full h-full object-cover filter brightness-75 group-hover:scale-105 transition-transform duration-500"/>
                             <div class="absolute inset-0 bg-gradient-to-t from-surface-charcoal via-transparent to-transparent"></div>
-                            <span class="absolute bottom-4 left-6 bg-pure-black/80 border border-border-steel font-label-caps text-xs text-[#0ea5e9] px-3 py-1 uppercase font-bold rounded-lg flex items-center gap-2">
+                            <span class="absolute bottom-4 left-6 bg-pure-black/80 border border-border-steel font-label-caps text-xs text-[#EA580C] px-3 py-1 uppercase font-bold rounded-lg flex items-center gap-2">
                                 <span class="material-symbols-outlined text-sm">engineering</span> SECTOR METALÚRGICO
                             </span>
                         </div>
@@ -315,23 +347,23 @@
                                     Fabricamos estructuras de acero de alta resistencia, tinglados, portones artísticos, barandas y soluciones industriales adaptadas a pliegos técnicos rigurosos.
                                 </p>
                                 <ul class="text-xs text-on-surface-variant flex flex-col gap-2">
-                                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#0ea5e9]"></span> Galpones y Tinglados Industriales</li>
-                                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#0ea5e9]"></span> Portones Artísticos e Industriales</li>
-                                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#0ea5e9]"></span> Escaleras, Barandas y Pasarelas de Seguridad</li>
+                                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#EA580C]"></span> Galpones y Tinglados Industriales</li>
+                                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#EA580C]"></span> Portones Artísticos e Industriales</li>
+                                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#EA580C]"></span> Escaleras, Barandas y Pasarelas de Seguridad</li>
                                 </ul>
                             </div>
-                            <button onclick="openSectorModal('metalurgico')" class="w-full text-center bg-[#0ea5e9] hover:bg-[#38bdf8] text-pure-black font-label-caps text-xs font-bold py-4 uppercase transition-all tracking-wide rounded-lg block shadow-[2px_2px_0px_#18181B] active:translate-y-1 active:shadow-none">
+                            <button onclick="openSectorModal('metalurgico')" class="w-full text-center bg-[#EA580C] hover:bg-[#ff7b33] text-pure-black font-label-caps text-xs font-bold py-4 uppercase transition-all tracking-wide rounded-lg block shadow-[2px_2px_0px_#18181B] active:translate-y-1 active:shadow-none">
                                 Ver Catálogo Completo
                             </button>
                         </div>
                     </div>
 
                     <!-- Card 2: Sector Aluminio -->
-                    <div class="bg-surface-charcoal border border-border-steel rounded-lg overflow-hidden flex flex-col justify-between shadow-[6px_6px_0px_rgba(0,0,0,0.5)] group hover:border-[#0ea5e9] transition-colors duration-300">
+                    <div class="bg-surface-charcoal border border-border-steel rounded-lg overflow-hidden flex flex-col justify-between shadow-[6px_6px_0px_rgba(0,0,0,0.5)] group hover:border-[#EA580C] transition-colors duration-300">
                         <div class="h-64 overflow-hidden relative">
                             <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Carpintería de Aluminio" class="w-full h-full object-cover filter brightness-75 group-hover:scale-105 transition-transform duration-500"/>
                             <div class="absolute inset-0 bg-gradient-to-t from-surface-charcoal via-transparent to-transparent"></div>
-                            <span class="absolute bottom-4 left-6 bg-pure-black/80 border border-border-steel font-label-caps text-xs text-[#0ea5e9] px-3 py-1 uppercase font-bold rounded-lg flex items-center gap-2">
+                            <span class="absolute bottom-4 left-6 bg-pure-black/80 border border-border-steel font-label-caps text-xs text-[#EA580C] px-3 py-1 uppercase font-bold rounded-lg flex items-center gap-2">
                                 <span class="material-symbols-outlined text-sm">window</span> SECTOR ALUMINIO
                             </span>
                         </div>
@@ -342,12 +374,12 @@
                                     Diseño e instalación de aberturas de aluminio a medida, frentes vidriados integrales, DVH (Doble Vidriado Hermético) y cerramientos para oficinas y comercios.
                                 </p>
                                 <ul class="text-xs text-on-surface-variant flex flex-col gap-2">
-                                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#0ea5e9]"></span> Aberturas a medida (Módena, A30, etc.)</li>
-                                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#0ea5e9]"></span> Frentes Integrales y Piel de Vidrio</li>
-                                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#0ea5e9]"></span> Cerramientos Termoacústicos (DVH)</li>
+                                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#EA580C]"></span> Aberturas a medida (Módena, A30, etc.)</li>
+                                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#EA580C]"></span> Frentes Integrales y Piel de Vidrio</li>
+                                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#EA580C]"></span> Cerramientos Termoacústicos (DVH)</li>
                                 </ul>
                             </div>
-                            <button onclick="openSectorModal('aluminio')" class="w-full text-center bg-[#0ea5e9] hover:bg-[#38bdf8] text-pure-black font-label-caps text-xs font-bold py-4 uppercase transition-all tracking-wide rounded-lg block shadow-[2px_2px_0px_#18181B] active:translate-y-1 active:shadow-none">
+                            <button onclick="openSectorModal('aluminio')" class="w-full text-center bg-[#EA580C] hover:bg-[#ff7b33] text-pure-black font-label-caps text-xs font-bold py-4 uppercase transition-all tracking-wide rounded-lg block shadow-[2px_2px_0px_#18181B] active:translate-y-1 active:shadow-none">
                                 Ver Catálogo Completo
                             </button>
                         </div>
@@ -362,12 +394,12 @@
             <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop">
                 
                 <div class="flex flex-col gap-4 mb-16 text-center">
-                    <span class="font-label-caps text-[#0ea5e9] uppercase tracking-widest text-xs font-bold">COMPROMISO EN OBRA</span>
+                    <span class="font-label-caps text-[#EA580C] uppercase tracking-widest text-xs font-bold">COMPROMISO EN OBRA</span>
                     <h2 class="font-headline-lg text-3xl md:text-4xl font-black text-on-background uppercase tracking-tighter">
                         NUESTRAS OBRAS
                     </h2>
                     <p class="text-sm text-on-surface-variant max-w-2xl mx-auto">Una muestra de proyectos reales de carpintería metálica y aluminio ejecutados bajo rigurosos estándares profesionales.</p>
-                    <div class="h-1 w-20 bg-[#0ea5e9] mx-auto"></div>
+                    <div class="h-1 w-20 bg-[#EA580C] mx-auto"></div>
                 </div>
 
                 <!-- Gallery Grid -->
@@ -380,7 +412,7 @@
                         </div>
                         <div class="absolute inset-0 bg-gradient-to-t from-pure-black via-pure-black/30 to-transparent opacity-90"></div>
                         <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col gap-1">
-                            <span class="font-label-caps text-[10px] text-[#0ea5e9] uppercase font-bold tracking-wider">Sector Metalúrgico</span>
+                            <span class="font-label-caps text-[10px] text-[#EA580C] uppercase font-bold tracking-wider">Sector Metalúrgico</span>
                             <h3 class="font-title-md text-lg font-bold text-on-background uppercase">Tinglado y Galpón Logístico</h3>
                             <p class="text-[10px] text-on-surface-variant">Estructura reticulada pesada en Mendoza.</p>
                         </div>
@@ -393,7 +425,7 @@
                         </div>
                         <div class="absolute inset-0 bg-gradient-to-t from-pure-black via-pure-black/30 to-transparent opacity-90"></div>
                         <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col gap-1">
-                            <span class="font-label-caps text-[10px] text-[#0ea5e9] uppercase font-bold tracking-wider">Sector Aluminio</span>
+                            <span class="font-label-caps text-[10px] text-[#EA580C] uppercase font-bold tracking-wider">Sector Aluminio</span>
                             <h3 class="font-title-md text-lg font-bold text-on-background uppercase">Frente Vidriado de Oficina</h3>
                             <p class="text-[10px] text-on-surface-variant">Instalación en A30 de alta gama con perfiles negros.</p>
                         </div>
@@ -406,7 +438,7 @@
                         </div>
                         <div class="absolute inset-0 bg-gradient-to-t from-pure-black via-pure-black/30 to-transparent opacity-90"></div>
                         <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col gap-1">
-                            <span class="font-label-caps text-[10px] text-[#0ea5e9] uppercase font-bold tracking-wider">Sector Metalúrgico</span>
+                            <span class="font-label-caps text-[10px] text-[#EA580C] uppercase font-bold tracking-wider">Sector Metalúrgico</span>
                             <h3 class="font-title-md text-lg font-bold text-on-background uppercase">Portón Artístico Residencial</h3>
                             <p class="text-[10px] text-on-surface-variant">Hierro forjado y corte pantógrafo personalizado.</p>
                         </div>
@@ -419,7 +451,7 @@
                         </div>
                         <div class="absolute inset-0 bg-gradient-to-t from-pure-black via-pure-black/30 to-transparent opacity-90"></div>
                         <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col gap-1">
-                            <span class="font-label-caps text-[10px] text-[#0ea5e9] uppercase font-bold tracking-wider">Sector Aluminio</span>
+                            <span class="font-label-caps text-[10px] text-[#EA580C] uppercase font-bold tracking-wider">Sector Aluminio</span>
                             <h3 class="font-title-md text-lg font-bold text-on-background uppercase">Ventanas Módena Termoacústicas</h3>
                             <p class="text-[10px] text-on-surface-variant">Aberturas con doble vidriado en obra privada.</p>
                         </div>
@@ -432,7 +464,7 @@
                         </div>
                         <div class="absolute inset-0 bg-gradient-to-t from-pure-black via-pure-black/30 to-transparent opacity-90"></div>
                         <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col gap-1">
-                            <span class="font-label-caps text-[10px] text-[#0ea5e9] uppercase font-bold tracking-wider">Sector Metalúrgico</span>
+                            <span class="font-label-caps text-[10px] text-[#EA580C] uppercase font-bold tracking-wider">Sector Metalúrgico</span>
                             <h3 class="font-title-md text-lg font-bold text-on-background uppercase">Escaleras y Pasarelas Técnicas</h3>
                             <p class="text-[10px] text-on-surface-variant">Soportes de seguridad para planta industrial en Luján.</p>
                         </div>
@@ -445,7 +477,7 @@
                         </div>
                         <div class="absolute inset-0 bg-gradient-to-t from-pure-black via-pure-black/30 to-transparent opacity-90"></div>
                         <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col gap-1">
-                            <span class="font-label-caps text-[10px] text-[#0ea5e9] uppercase font-bold tracking-wider">Sector Aluminio</span>
+                            <span class="font-label-caps text-[10px] text-[#EA580C] uppercase font-bold tracking-wider">Sector Aluminio</span>
                             <h3 class="font-title-md text-lg font-bold text-on-background uppercase">Divisores y Mamparas Vidriadas</h3>
                             <p class="text-[10px] text-on-surface-variant">Mamparas sanitarias y divisores acústicos comerciales.</p>
                         </div>
@@ -460,11 +492,11 @@
             <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop">
                 
                 <div class="flex flex-col gap-4 mb-16 text-center">
-                    <span class="font-label-caps text-[#0ea5e9] uppercase tracking-widest text-xs font-bold">VALORACIONES</span>
+                    <span class="font-label-caps text-[#EA580C] uppercase tracking-widest text-xs font-bold">VALORACIONES</span>
                     <h2 class="font-headline-lg text-3xl md:text-4xl font-black text-on-background uppercase tracking-tighter">
                         QUÉ DICEN NUESTROS CLIENTES
                     </h2>
-                    <div class="h-1 w-20 bg-[#0ea5e9] mx-auto"></div>
+                    <div class="h-1 w-20 bg-[#EA580C] mx-auto"></div>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -472,7 +504,7 @@
                     <!-- Testimonial 1 -->
                     <div class="bg-surface-charcoal border border-border-steel p-8 rounded-lg flex flex-col justify-between shadow-[4px_4px_0px_rgba(0,0,0,0.3)]">
                         <div class="flex flex-col gap-4">
-                            <div class="flex text-[#0ea5e9]">
+                            <div class="flex text-primary">
                                 <span class="material-symbols-outlined text-sm">star</span>
                                 <span class="material-symbols-outlined text-sm">star</span>
                                 <span class="material-symbols-outlined text-sm">star</span>
@@ -485,14 +517,14 @@
                         </div>
                         <div class="mt-6 flex flex-col gap-1 border-t border-border-steel/50 pt-4">
                             <span class="font-bold text-on-background text-sm font-title-md">Arq. Roberto Giménez</span>
-                            <span class="font-label-caps text-[9px] text-[#0ea5e9] uppercase tracking-wider">Estudio G&amp;Asociados</span>
+                            <span class="font-label-caps text-[9px] text-[#EA580C] uppercase tracking-wider">Estudio G&amp;Asociados</span>
                         </div>
                     </div>
 
                     <!-- Testimonial 2 -->
                     <div class="bg-surface-charcoal border border-border-steel p-8 rounded-lg flex flex-col justify-between shadow-[4px_4px_0px_rgba(0,0,0,0.3)]">
                         <div class="flex flex-col gap-4">
-                            <div class="flex text-[#0ea5e9]">
+                            <div class="flex text-primary">
                                 <span class="material-symbols-outlined text-sm">star</span>
                                 <span class="material-symbols-outlined text-sm">star</span>
                                 <span class="material-symbols-outlined text-sm">star</span>
@@ -505,14 +537,14 @@
                         </div>
                         <div class="mt-6 flex flex-col gap-1 border-t border-border-steel/50 pt-4">
                             <span class="font-bold text-on-background text-sm font-title-md">Ing. Marcelo Altieri</span>
-                            <span class="font-label-caps text-[9px] text-[#0ea5e9] uppercase tracking-wider">Director de Obras - Transportes Cuyo</span>
+                            <span class="font-label-caps text-[9px] text-[#EA580C] uppercase tracking-wider">Director de Obras - Transportes Cuyo</span>
                         </div>
                     </div>
 
                     <!-- Testimonial 3 -->
                     <div class="bg-surface-charcoal border border-border-steel p-8 rounded-lg flex flex-col justify-between shadow-[4px_4px_0px_rgba(0,0,0,0.3)]">
                         <div class="flex flex-col gap-4">
-                            <div class="flex text-[#0ea5e9]">
+                            <div class="flex text-primary">
                                 <span class="material-symbols-outlined text-sm">star</span>
                                 <span class="material-symbols-outlined text-sm">star</span>
                                 <span class="material-symbols-outlined text-sm">star</span>
@@ -525,7 +557,7 @@
                         </div>
                         <div class="mt-6 flex flex-col gap-1 border-t border-border-steel/50 pt-4">
                             <span class="font-bold text-on-background text-sm font-title-md">Clara Domínguez</span>
-                            <span class="font-label-caps text-[9px] text-[#0ea5e9] uppercase tracking-wider">Propietaria Residencial</span>
+                            <span class="font-label-caps text-[9px] text-[#EA580C] uppercase tracking-wider">Propietaria Residencial</span>
                         </div>
                     </div>
 
@@ -538,20 +570,20 @@
             <div class="max-w-[800px] mx-auto px-margin-mobile md:px-0">
                 
                 <div class="flex flex-col gap-4 mb-16 text-center">
-                    <span class="font-label-caps text-[#0ea5e9] uppercase tracking-widest text-xs font-bold">PREGUNTAS FRECUENTES</span>
+                    <span class="font-label-caps text-[#EA580C] uppercase tracking-widest text-xs font-bold">PREGUNTAS FRECUENTES</span>
                     <h2 class="font-headline-lg text-3xl font-black text-on-background uppercase tracking-tighter">
                         RESOLVÉ TUS DUDAS
                     </h2>
-                    <div class="h-1 w-20 bg-[#0ea5e9] mx-auto"></div>
+                    <div class="h-1 w-20 bg-[#EA580C] mx-auto"></div>
                 </div>
 
                 <div class="flex flex-col gap-4" id="faq-accordion">
                     
                     <!-- FAQ 1 -->
                     <div class="bg-surface-container border border-border-steel rounded-lg overflow-hidden">
-                        <button class="w-full flex justify-between items-center p-6 text-left font-bold text-on-background text-sm uppercase hover:text-[#0ea5e9] transition-colors focus:outline-none" onclick="toggleFaq(this)">
+                        <button class="w-full flex justify-between items-center p-6 text-left font-bold text-on-background text-sm uppercase hover:text-[#EA580C] transition-colors focus:outline-none" onclick="toggleFaq(this)">
                             ¿Realizan presupuestos sin cargo en Mendoza?
-                            <span class="material-symbols-outlined text-[#0ea5e9] transition-transform duration-300">keyboard_arrow_down</span>
+                            <span class="material-symbols-outlined text-[#EA580C] transition-transform duration-300">keyboard_arrow_down</span>
                         </button>
                         <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-surface-charcoal/30">
                             <p class="p-6 text-xs text-on-surface-variant leading-relaxed">
@@ -562,9 +594,9 @@
 
                     <!-- FAQ 2 -->
                     <div class="bg-surface-container border border-border-steel rounded-lg overflow-hidden">
-                        <button class="w-full flex justify-between items-center p-6 text-left font-bold text-on-background text-sm uppercase hover:text-[#0ea5e9] transition-colors focus:outline-none" onclick="toggleFaq(this)">
+                        <button class="w-full flex justify-between items-center p-6 text-left font-bold text-on-background text-sm uppercase hover:text-[#EA580C] transition-colors focus:outline-none" onclick="toggleFaq(this)">
                             ¿Cuáles son los plazos promedio de entrega?
-                            <span class="material-symbols-outlined text-[#0ea5e9] transition-transform duration-300">keyboard_arrow_down</span>
+                            <span class="material-symbols-outlined text-[#EA580C] transition-transform duration-300">keyboard_arrow_down</span>
                         </button>
                         <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-surface-charcoal/30">
                             <p class="p-6 text-xs text-on-surface-variant leading-relaxed">
@@ -575,9 +607,9 @@
 
                     <!-- FAQ 3 -->
                     <div class="bg-surface-container border border-border-steel rounded-lg overflow-hidden">
-                        <button class="w-full flex justify-between items-center p-6 text-left font-bold text-on-background text-sm uppercase hover:text-[#0ea5e9] transition-colors focus:outline-none" onclick="toggleFaq(this)">
+                        <button class="w-full flex justify-between items-center p-6 text-left font-bold text-on-background text-sm uppercase hover:text-[#EA580C] transition-colors focus:outline-none" onclick="toggleFaq(this)">
                             ¿Qué zonas de trabajo cubren en la región?
-                            <span class="material-symbols-outlined text-[#0ea5e9] transition-transform duration-300">keyboard_arrow_down</span>
+                            <span class="material-symbols-outlined text-[#EA580C] transition-transform duration-300">keyboard_arrow_down</span>
                         </button>
                         <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-surface-charcoal/30">
                             <p class="p-6 text-xs text-on-surface-variant leading-relaxed">
@@ -588,9 +620,9 @@
 
                     <!-- FAQ 4 -->
                     <div class="bg-surface-container border border-border-steel rounded-lg overflow-hidden">
-                        <button class="w-full flex justify-between items-center p-6 text-left font-bold text-on-background text-sm uppercase hover:text-[#0ea5e9] transition-colors focus:outline-none" onclick="toggleFaq(this)">
+                        <button class="w-full flex justify-between items-center p-6 text-left font-bold text-on-background text-sm uppercase hover:text-[#EA580C] transition-colors focus:outline-none" onclick="toggleFaq(this)">
                             ¿Qué líneas de aluminio y tipos de metal trabajan?
-                            <span class="material-symbols-outlined text-[#0ea5e9] transition-transform duration-300">keyboard_arrow_down</span>
+                            <span class="material-symbols-outlined text-[#EA580C] transition-transform duration-300">keyboard_arrow_down</span>
                         </button>
                         <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-surface-charcoal/30">
                             <p class="p-6 text-xs text-on-surface-variant leading-relaxed">
@@ -611,13 +643,13 @@
                     <!-- Left: Form -->
                     <div class="lg:col-span-7 bg-surface-charcoal border border-border-steel p-8 rounded-lg shadow-[8px_8px_0px_rgba(0,0,0,0.6)]">
                         <div class="flex flex-col gap-4 mb-8">
-                            <span class="font-label-caps text-[#0ea5e9] uppercase tracking-widest text-xs font-bold">CONTACTO DIRECTO</span>
+                            <span class="font-label-caps text-[#EA580C] uppercase tracking-widest text-xs font-bold">CONTACTO DIRECTO</span>
                             <h3 class="font-title-md text-2xl font-black text-on-background uppercase tracking-tight">PRESUPUESTAR PROYECTO</h3>
                             <p class="text-xs text-on-surface-variant">Completá el formulario indicando las medidas o el rubro del trabajo. Un supervisor técnico procesará tu cotización en el día.</p>
                         </div>
 
                         <!-- Simulated alert success -->
-                        <div id="form-success" class="hidden mb-6 bg-surface-container border border-[#0ea5e9] p-4 rounded-lg flex items-center gap-3 text-[#0ea5e9]">
+                        <div id="form-success" class="hidden mb-6 bg-surface-container border border-[#EA580C] p-4 rounded-lg flex items-center gap-3 text-[#EA580C]">
                             <span class="material-symbols-outlined">check_circle</span>
                             <div>
                                 <span class="font-label-caps text-xs font-bold block uppercase">Mensaje enviado</span>
@@ -629,20 +661,20 @@
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <div class="flex flex-col gap-1">
                                     <label for="name" class="font-label-caps text-xs text-on-surface uppercase font-bold">Nombre Completo *</label>
-                                    <input type="text" id="name" required class="bg-background border border-border-steel text-on-background px-4 py-2.5 focus:border-[#0ea5e9] focus:ring-1 focus:ring-[#0ea5e9] rounded-lg text-sm transition-all"/>
+                                    <input type="text" id="name" required class="bg-background border border-border-steel text-on-background px-4 py-2.5 focus:border-[#EA580C] focus:ring-1 focus:ring-[#EA580C] rounded-lg text-sm transition-all"/>
                                 </div>
                                 <div class="flex flex-col gap-1">
                                     <label for="phone" class="font-label-caps text-xs text-on-surface uppercase font-bold">Teléfono de Contacto *</label>
-                                    <input type="tel" id="phone" required class="bg-background border border-border-steel text-on-background px-4 py-2.5 focus:border-[#0ea5e9] focus:ring-1 focus:ring-[#0ea5e9] rounded-lg text-sm transition-all"/>
+                                    <input type="tel" id="phone" required class="bg-background border border-border-steel text-on-background px-4 py-2.5 focus:border-[#EA580C] focus:ring-1 focus:ring-[#EA580C] rounded-lg text-sm transition-all"/>
                                 </div>
                             </div>
                             <div class="flex flex-col gap-1">
                                 <label for="email" class="font-label-caps text-xs text-on-surface uppercase font-bold">Correo Electrónico *</label>
-                                <input type="email" id="email" required class="bg-background border border-border-steel text-on-background px-4 py-2.5 focus:border-[#0ea5e9] focus:ring-1 focus:ring-[#0ea5e9] rounded-lg text-sm transition-all"/>
+                                <input type="email" id="email" required class="bg-background border border-border-steel text-on-background px-4 py-2.5 focus:border-[#EA580C] focus:ring-1 focus:ring-[#EA580C] rounded-lg text-sm transition-all"/>
                             </div>
                             <div class="flex flex-col gap-1">
                                 <label for="product-selected" class="font-label-caps text-xs text-on-surface uppercase font-bold">Sector / Trabajo a Cotizar</label>
-                                <select id="product-selected" class="bg-background border border-border-steel text-on-background px-4 py-2.5 focus:border-[#0ea5e9] focus:ring-1 focus:ring-[#0ea5e9] rounded-lg text-sm transition-all">
+                                <select id="product-selected" class="bg-background border border-border-steel text-on-background px-4 py-2.5 focus:border-[#EA580C] focus:ring-1 focus:ring-[#EA580C] rounded-lg text-sm transition-all">
                                     <option value="Carpintería General">Consulta General / Ambos</option>
                                     <option value="Sector Metalúrgico">Sector Metalúrgico (Estructuras y Portones)</option>
                                     <option value="Sector Aluminio">Sector Aluminio (Aberturas y Frentes)</option>
@@ -650,10 +682,10 @@
                             </div>
                             <div class="flex flex-col gap-1">
                                 <label for="message" class="font-label-caps text-xs text-on-surface uppercase font-bold">Detalles o Pliegos del Trabajo *</label>
-                                <textarea id="message" required rows="4" placeholder="Ej: Necesito cotizar 3 aberturas Módena y portón artístico para una vivienda en Maipú..." class="bg-background border border-border-steel text-on-background px-4 py-2.5 focus:border-[#0ea5e9] focus:ring-1 focus:ring-[#0ea5e9] rounded-lg text-sm transition-all"></textarea>
+                                <textarea id="message" required rows="4" placeholder="Ej: Necesito cotizar 3 aberturas Módena y portón artístico para una vivienda en Maipú..." class="bg-background border border-border-steel text-on-background px-4 py-2.5 focus:border-[#EA580C] focus:ring-1 focus:ring-[#EA580C] rounded-lg text-sm transition-all"></textarea>
                             </div>
                             
-                            <button type="submit" class="bg-[#0ea5e9] text-pure-black font-label-caps uppercase py-4 font-bold hover:bg-[#38bdf8] transition-all duration-300 shadow-[4px_4px_0px_#18181B] hover:shadow-[6px_6px_0px_#18181B] active:translate-y-1 active:shadow-[2px_2px_0px_#18181B] rounded-lg mt-2 text-center w-full">
+                            <button type="submit" class="bg-[#EA580C] text-pure-black font-label-caps uppercase py-4 font-bold hover:bg-[#ff7b33] transition-all duration-300 shadow-[4px_4px_0px_#1F1E21] hover:shadow-[6px_6px_0px_#1F1E21] active:translate-y-1 active:shadow-[2px_2px_0px_#1F1E21] rounded-lg mt-2 text-center w-full">
                                 ENVIAR CONSULTA PROFESIONAL
                             </button>
                         </form>
@@ -664,32 +696,32 @@
                         
                         <!-- Contact info -->
                         <div class="bg-surface-charcoal border border-border-steel p-6 rounded-lg shadow-[4px_4px_0px_rgba(0,0,0,0.3)]">
-                            <span class="font-label-caps text-[#0ea5e9] uppercase tracking-widest text-xs font-bold block mb-4">PLANTA INDUSTRIAL Y VENTAS</span>
+                            <span class="font-label-caps text-[#EA580C] uppercase tracking-widest text-xs font-bold block mb-4">PLANTA INDUSTRIAL Y VENTAS</span>
                             
                             <div class="flex flex-col gap-4">
                                 <div class="flex items-start gap-3">
-                                    <span class="material-symbols-outlined text-[#0ea5e9] mt-0.5">location_on</span>
+                                    <span class="material-symbols-outlined text-[#EA580C] mt-0.5">location_on</span>
                                     <div>
                                         <h5 class="font-bold text-on-background uppercase text-xs font-label-caps">Ubicación de Planta</h5>
                                         <p class="text-xs text-on-surface-variant">Carril Chimbas Sur 433, Palmira,<br/>Mendoza, Argentina</p>
                                     </div>
                                 </div>
                                 <div class="flex items-start gap-3">
-                                    <span class="material-symbols-outlined text-[#0ea5e9] mt-0.5">call</span>
+                                    <span class="material-symbols-outlined text-[#EA580C] mt-0.5">call</span>
                                     <div>
                                         <h5 class="font-bold text-on-background uppercase text-xs font-label-caps">Teléfonos Directos</h5>
                                         <p class="text-xs text-on-surface-variant">2634331229 / 2634477390</p>
                                     </div>
                                 </div>
                                 <div class="flex items-start gap-3">
-                                    <span class="material-symbols-outlined text-[#0ea5e9] mt-0.5">mail</span>
+                                    <span class="material-symbols-outlined text-[#EA580C] mt-0.5">mail</span>
                                     <div>
                                         <h5 class="font-bold text-on-background uppercase text-xs font-label-caps">Email de Contacto</h5>
                                         <p class="text-xs text-on-surface-variant">plecormet@gmail.com</p>
                                     </div>
                                 </div>
                                 <div class="flex items-start gap-3">
-                                    <span class="material-symbols-outlined text-[#0ea5e9] mt-0.5">schedule</span>
+                                    <span class="material-symbols-outlined text-[#EA580C] mt-0.5">schedule</span>
                                     <div>
                                         <h5 class="font-bold text-on-background uppercase text-xs font-label-caps">Horarios de Atención</h5>
                                         <p class="text-xs text-on-surface-variant">Lunes a Viernes: 09:00 a 17:00 hs<br/>Sábados: 09:00 a 13:00 hs</p>
@@ -700,24 +732,24 @@
 
                         <!-- Mock Map (Dark blueprint style representing Mendoza CD) -->
                         <div class="relative bg-surface-charcoal border border-border-steel p-2 rounded-lg shadow-[4px_4px_0px_rgba(0,0,0,0.5)] overflow-hidden h-[330px]">
-                            <div class="absolute inset-0 bg-[#0F0F12] p-4 flex flex-col justify-between">
-                                <div class="w-full h-full relative rounded-lg overflow-hidden border border-border-steel bg-[#18181B]">
+                            <div class="absolute inset-0 bg-[#141316] p-4 flex flex-col justify-between">
+                                <div class="w-full h-full relative rounded-lg overflow-hidden border border-border-steel bg-[#1c1b1e]">
                                     <!-- Blueprint lines -->
-                                    <div class="absolute inset-0 opacity-15" style="background-image: linear-gradient(#3F3F46 1px, transparent 1px), linear-gradient(90deg, #3F3F46 1px, transparent 1px); background-size: 24px 24px;"></div>
+                                    <div class="absolute inset-0 opacity-15" style="background-image: linear-gradient(#4A4A4A 1px, transparent 1px), linear-gradient(90deg, #4A4A4A 1px, transparent 1px); background-size: 24px 24px;"></div>
                                     <!-- Simulated Route -->
-                                    <div class="absolute top-1/2 left-0 w-full h-8 bg-[#27272A] -translate-y-1/2 border-y border-border-steel flex items-center justify-center">
-                                        <span class="font-label-caps text-[9px] text-[#0ea5e9] tracking-widest uppercase">CARRIL CHIMBAS SUR 433</span>
+                                    <div class="absolute top-1/2 left-0 w-full h-8 bg-[#3A3A3A] -translate-y-1/2 border-y border-border-steel flex items-center justify-center">
+                                        <span class="font-label-caps text-[9px] text-[#EA580C] tracking-widest uppercase">CARRIL CHIMBAS SUR 433</span>
                                     </div>
-                                    <div class="absolute left-1/3 top-0 h-full w-8 bg-[#27272A] border-x border-border-steel flex items-center justify-center">
-                                        <span class="font-label-caps text-[7px] text-[#0ea5e9] rotate-90 tracking-widest uppercase whitespace-nowrap">ACCESO PALMIRA</span>
+                                    <div class="absolute left-1/3 top-0 h-full w-8 bg-[#3A3A3A] border-x border-border-steel flex items-center justify-center">
+                                        <span class="font-label-caps text-[7px] text-[#EA580C] rotate-90 tracking-widest uppercase whitespace-nowrap">ACCESO PALMIRA</span>
                                     </div>
                                     <!-- Pin -->
                                     <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center z-10 animate-bounce">
-                                        <span class="material-symbols-outlined text-4xl text-[#0ea5e9]" style="font-variation-settings: 'FILL' 1;">location_on</span>
-                                        <span class="bg-[#0ea5e9] text-pure-black font-label-caps text-[9px] px-2 py-0.5 font-bold whitespace-nowrap rounded uppercase shadow-lg border border-[#38bdf8]">PLECORMET SA</span>
+                                        <span class="material-symbols-outlined text-4xl text-[#EA580C]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+                                        <span class="bg-[#EA580C] text-pure-black font-label-caps text-[9px] px-2 py-0.5 font-bold whitespace-nowrap rounded uppercase shadow-lg border border-[#ff7b33]">PLECORMET SA</span>
                                     </div>
                                     <div class="absolute bottom-2 right-2 bg-pure-black/80 border border-border-steel px-2 py-1 rounded">
-                                        <span class="font-technical-data text-[9px] text-[#f4f4f5]">PALMIRA, MZA</span>
+                                        <span class="font-technical-data text-[9px] text-[#e5e1e5]">PALMIRA, MZA</span>
                                     </div>
                                 </div>
                             </div>
@@ -729,37 +761,37 @@
         </section>
 
         <!-- 10. FOOTER -->
-        <footer class="bg-surface-container w-full py-20 border-t-2 border-border-steel text-[#a1a1aa] font-body-md shadow-2xl">
+        <footer class="bg-surface-container w-full py-20 border-t-2 border-border-steel text-[#e5e1e5]/60 font-body-md shadow-2xl">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto">
                 <div class="col-span-1 flex flex-col gap-4">
-                    <span class="font-title-md text-lg text-on-background font-bold uppercase tracking-tight">PLECORMET <span class="text-[#0ea5e9]">SA</span></span>
+                    <span class="font-title-md text-lg text-on-background font-bold uppercase tracking-tight">PLECORMET <span class="text-primary font-black">SA</span></span>
                     <p class="text-xs">Socio estratégico en Mendoza con más de 25 años en la fabricación de carpintería de aluminio y metálica. Soluciones de alta calidad bajo estricta supervisión profesional.</p>
                 </div>
                 <div class="col-span-1 md:col-span-2 flex flex-col gap-4">
                     <span class="font-label-caps text-xs uppercase text-on-background font-bold tracking-wider">Navegación</span>
                     <div class="grid grid-cols-2 gap-2 text-xs">
-                        <a class="hover:text-[#0ea5e9] transition-colors" href="#inicio">Inicio</a>
-                        <a class="hover:text-[#0ea5e9] transition-colors" href="#nosotros">Nosotros</a>
-                        <a class="hover:text-[#0ea5e9] transition-colors" href="#sectores" onclick="openSectorModal('metalurgico')">Sector Metalúrgico</a>
-                        <a class="hover:text-[#0ea5e9] transition-colors" href="#sectores" onclick="openSectorModal('aluminio')">Sector Aluminio</a>
-                        <a class="hover:text-[#0ea5e9] transition-colors" href="#trabajos">Trabajos Realizados</a>
-                        <a class="hover:text-[#0ea5e9] transition-colors" href="#testimonios">Testimonios</a>
-                        <a class="hover:text-[#0ea5e9] transition-colors" href="#faq">Preguntas</a>
-                        <a class="hover:text-[#0ea5e9] transition-colors" href="#contacto">Contacto</a>
+                        <a class="hover:text-primary transition-colors" href="#inicio">Inicio</a>
+                        <a class="hover:text-primary transition-colors" href="#nosotros">Nosotros</a>
+                        <a class="hover:text-primary transition-colors" href="#sectores" onclick="openSectorModal('metalurgico')">Sector Metalúrgico</a>
+                        <a class="hover:text-primary transition-colors" href="#sectores" onclick="openSectorModal('aluminio')">Sector Aluminio</a>
+                        <a class="hover:text-primary transition-colors" href="#trabajos">Trabajos Realizados</a>
+                        <a class="hover:text-primary transition-colors" href="#testimonios">Testimonios</a>
+                        <a class="hover:text-primary transition-colors" href="#faq">Preguntas</a>
+                        <a class="hover:text-primary transition-colors" href="#contacto">Contacto</a>
                     </div>
                 </div>
                 <div class="col-span-1 flex flex-col gap-4 border-l border-border-steel/30 pl-0 md:pl-8">
                     <span class="font-label-caps text-xs uppercase text-on-background font-bold tracking-wider">Redes Oficiales</span>
                     <div class="flex gap-4">
-                        <a href="https://facebook.com" target="_blank" class="hover:text-[#0ea5e9] transition-colors flex items-center gap-2 text-xs">
+                        <a href="https://facebook.com" target="_blank" class="hover:text-primary transition-colors flex items-center gap-2 text-xs">
                             <span class="material-symbols-outlined text-lg">share</span> Facebook
                         </a>
-                        <a href="https://linkedin.com" target="_blank" class="hover:text-[#0ea5e9] transition-colors flex items-center gap-2 text-xs">
+                        <a href="https://linkedin.com" target="_blank" class="hover:text-primary transition-colors flex items-center gap-2 text-xs">
                             <span class="material-symbols-outlined text-lg">work</span> LinkedIn
                         </a>
                     </div>
                     <div class="mt-4 pt-4 border-t border-border-steel/50">
-                        <p class="text-[10px] uppercase font-bold text-[#f97316] flex items-center gap-1.5">
+                        <p class="text-[10px] uppercase font-bold text-[#f66018] flex items-center gap-1.5">
                             <span class="material-symbols-outlined text-xs">verified</span> CALIDAD CONTROLADA
                         </p>
                     </div>
@@ -774,12 +806,12 @@
     <!-- FLOATING WHATSAPP BUTTON (direct to both numbers) -->
     <div class="fixed bottom-8 right-8 z-50 flex flex-col gap-3 items-end">
         <div id="whatsapp-options" class="hidden flex-col gap-2 bg-surface-container border border-border-steel p-4 rounded-lg shadow-xl mb-1">
-            <span class="font-label-caps text-[9px] text-[#0ea5e9] font-bold uppercase tracking-wider block border-b border-border-steel pb-1.5 mb-1.5">¿Con quién deseas hablar?</span>
-            <a href="https://wa.me/542634331229" target="_blank" class="flex items-center gap-2 text-xs hover:text-[#0ea5e9] transition-colors">
-                <span class="material-symbols-outlined text-[#0ea5e9] text-base">call</span> Ventas / Metalúrgica
+            <span class="font-label-caps text-[9px] text-[#EA580C] font-bold uppercase tracking-wider block border-b border-border-steel pb-1.5 mb-1.5">¿Con quién deseas hablar?</span>
+            <a href="https://wa.me/542634331229" target="_blank" class="flex items-center gap-2 text-xs hover:text-[#EA580C] transition-colors">
+                <span class="material-symbols-outlined text-[#EA580C] text-base">call</span> Ventas / Metalúrgica
             </a>
-            <a href="https://wa.me/542634477390" target="_blank" class="flex items-center gap-2 text-xs hover:text-[#0ea5e9] transition-colors">
-                <span class="material-symbols-outlined text-[#0ea5e9] text-base">call</span> Ventas / Aluminio
+            <a href="https://wa.me/542634477390" target="_blank" class="flex items-center gap-2 text-xs hover:text-[#EA580C] transition-colors">
+                <span class="material-symbols-outlined text-[#EA580C] text-base">call</span> Ventas / Aluminio
             </a>
         </div>
         <button onclick="toggleWhatsAppMenu()" class="bg-[#25D366] text-pure-black p-4 rounded-full shadow-[4px_4px_0px_rgba(0,0,0,0.8)] hover:scale-110 active:scale-95 transition-transform flex items-center justify-center cursor-pointer" aria-label="Contacto por WhatsApp">
@@ -792,7 +824,7 @@
     <div id="modal-metalurgico" class="fixed inset-0 z-[100] bg-pure-black/90 hidden items-center justify-center p-4 overflow-y-auto modal-transition opacity-0 scale-95">
         <div class="bg-surface-container border border-border-steel w-full max-w-4xl rounded-lg shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
             <div class="flex justify-between items-center p-6 border-b border-border-steel bg-surface-container-high">
-                <div class="flex items-center gap-3 text-[#0ea5e9]">
+                <div class="flex items-center gap-3 text-[#EA580C]">
                     <span class="material-symbols-outlined text-3xl">engineering</span>
                     <span class="font-headline-lg text-xl md:text-2xl font-black text-on-background uppercase tracking-tight">SECTOR METALÚRGICO</span>
                 </div>
@@ -812,19 +844,19 @@
                     </div>
 
                     <div class="flex flex-col gap-3">
-                        <h5 class="font-label-caps text-xs text-[#0ea5e9] uppercase font-bold tracking-wider">Productos y Servicios Principales</h5>
+                        <h5 class="font-label-caps text-xs text-[#EA580C] uppercase font-bold tracking-wider">Productos y Servicios Principales</h5>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-on-surface-variant">
-                            <div class="flex items-center gap-2 border border-border-steel bg-[#0F0F12] p-3 rounded">
-                                <span class="material-symbols-outlined text-[#0ea5e9] text-base">architecture</span> Galpones e Industrial
+                            <div class="flex items-center gap-2 border border-border-steel bg-[#141316] p-3 rounded">
+                                <span class="material-symbols-outlined text-[#EA580C] text-base">architecture</span> Galpones e Industrial
                             </div>
-                            <div class="flex items-center gap-2 border border-border-steel bg-[#0F0F12] p-3 rounded">
-                                <span class="material-symbols-outlined text-[#0ea5e9] text-base">gate</span> Portones Artísticos
+                            <div class="flex items-center gap-2 border border-border-steel bg-[#141316] p-3 rounded">
+                                <span class="material-symbols-outlined text-[#EA580C] text-base">gate</span> Portones Artísticos
                             </div>
-                            <div class="flex items-center gap-2 border border-border-steel bg-[#0F0F12] p-3 rounded">
-                                <span class="material-symbols-outlined text-[#0ea5e9] text-base">stairs</span> Escaleras de Seguridad
+                            <div class="flex items-center gap-2 border border-border-steel bg-[#141316] p-3 rounded">
+                                <span class="material-symbols-outlined text-[#EA580C] text-base">stairs</span> Escaleras de Seguridad
                             </div>
-                            <div class="flex items-center gap-2 border border-border-steel bg-[#0F0F12] p-3 rounded">
-                                <span class="material-symbols-outlined text-[#0ea5e9] text-base">construction</span> Corte y Plegado a Medida
+                            <div class="flex items-center gap-2 border border-border-steel bg-[#141316] p-3 rounded">
+                                <span class="material-symbols-outlined text-[#EA580C] text-base">construction</span> Corte y Plegado a Medida
                             </div>
                         </div>
                     </div>
@@ -841,10 +873,10 @@
 
                 <!-- Right: Illustration -->
                 <div class="md:w-2/5 flex flex-col gap-4">
-                    <div class="rounded-lg overflow-hidden border border-border-steel bg-[#0F0F12] p-1.5 h-64">
+                    <div class="rounded-lg overflow-hidden border border-border-steel bg-[#141316] p-1.5 h-64">
                         <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=600&q=80" alt="Detalle Carpintería Metálica" class="w-full h-full object-cover rounded"/>
                     </div>
-                    <button onclick="quoteSector('Sector Metalúrgico')" class="w-full text-center bg-[#0ea5e9] hover:bg-[#38bdf8] text-pure-black font-label-caps text-xs font-bold py-4 uppercase transition-colors tracking-wide rounded-lg block shadow-[2px_2px_0px_#0F0F12]">
+                    <button onclick="quoteSector('Sector Metalúrgico')" class="w-full text-center bg-[#EA580C] hover:bg-[#ff7b33] text-pure-black font-label-caps text-xs font-bold py-4 uppercase transition-colors tracking-wide rounded-lg block shadow-[2px_2px_0px_#141316]">
                         Cotizar en este Sector
                     </button>
                 </div>
@@ -856,7 +888,7 @@
     <div id="modal-aluminio" class="fixed inset-0 z-[100] bg-pure-black/90 hidden items-center justify-center p-4 overflow-y-auto modal-transition opacity-0 scale-95">
         <div class="bg-surface-container border border-border-steel w-full max-w-4xl rounded-lg shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
             <div class="flex justify-between items-center p-6 border-b border-border-steel bg-surface-container-high">
-                <div class="flex items-center gap-3 text-[#0ea5e9]">
+                <div class="flex items-center gap-3 text-[#EA580C]">
                     <span class="material-symbols-outlined text-3xl">window</span>
                     <span class="font-headline-lg text-xl md:text-2xl font-black text-on-background uppercase tracking-tight">SECTOR ALUMINIO</span>
                 </div>
@@ -876,19 +908,19 @@
                     </div>
 
                     <div class="flex flex-col gap-3">
-                        <h5 class="font-label-caps text-xs text-[#0ea5e9] uppercase font-bold tracking-wider">Productos y Servicios Principales</h5>
+                        <h5 class="font-label-caps text-xs text-[#EA580C] uppercase font-bold tracking-wider">Productos y Servicios Principales</h5>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-on-surface-variant">
-                            <div class="flex items-center gap-2 border border-border-steel bg-[#0F0F12] p-3 rounded">
-                                <span class="material-symbols-outlined text-[#0ea5e9] text-base">view_in_ar</span> Aberturas Módena / A30
+                            <div class="flex items-center gap-2 border border-border-steel bg-[#141316] p-3 rounded">
+                                <span class="material-symbols-outlined text-[#EA580C] text-base">view_in_ar</span> Aberturas Módena / A30
                             </div>
-                            <div class="flex items-center gap-2 border border-border-steel bg-[#0F0F12] p-3 rounded">
-                                <span class="material-symbols-outlined text-[#0ea5e9] text-base">domain</span> Piel de Vidrio / Fachadas
+                            <div class="flex items-center gap-2 border border-border-steel bg-[#141316] p-3 rounded">
+                                <span class="material-symbols-outlined text-[#EA580C] text-base">domain</span> Piel de Vidrio / Fachadas
                             </div>
-                            <div class="flex items-center gap-2 border border-border-steel bg-[#0F0F12] p-3 rounded">
-                                <span class="material-symbols-outlined text-[#0ea5e9] text-base">layers</span> Aislamiento Térmico (DVH)
+                            <div class="flex items-center gap-2 border border-border-steel bg-[#141316] p-3 rounded">
+                                <span class="material-symbols-outlined text-[#EA580C] text-base">layers</span> Aislamiento Térmico (DVH)
                             </div>
-                            <div class="flex items-center gap-2 border border-border-steel bg-[#0F0F12] p-3 rounded">
-                                <span class="material-symbols-outlined text-[#0ea5e9] text-base">shower</span> Mamparas y Barandas
+                            <div class="flex items-center gap-2 border border-border-steel bg-[#141316] p-3 rounded">
+                                <span class="material-symbols-outlined text-[#EA580C] text-base">shower</span> Mamparas y Barandas
                             </div>
                         </div>
                     </div>
@@ -905,10 +937,10 @@
 
                 <!-- Right: Illustration -->
                 <div class="md:w-2/5 flex flex-col gap-4">
-                    <div class="rounded-lg overflow-hidden border border-border-steel bg-[#0F0F12] p-1.5 h-64">
+                    <div class="rounded-lg overflow-hidden border border-border-steel bg-[#141316] p-1.5 h-64">
                         <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Detalle Carpintería Aluminio" class="w-full h-full object-cover rounded"/>
                     </div>
-                    <button onclick="quoteSector('Sector Aluminio')" class="w-full text-center bg-[#0ea5e9] hover:bg-[#38bdf8] text-pure-black font-label-caps text-xs font-bold py-4 uppercase transition-colors tracking-wide rounded-lg block shadow-[2px_2px_0px_#0F0F12]">
+                    <button onclick="quoteSector('Sector Aluminio')" class="w-full text-center bg-[#EA580C] hover:bg-[#ff7b33] text-pure-black font-label-caps text-xs font-bold py-4 uppercase transition-colors tracking-wide rounded-lg block shadow-[2px_2px_0px_#141316]">
                         Cotizar en este Sector
                     </button>
                 </div>
@@ -919,7 +951,7 @@
     <!-- LIGHTBOX MODAL FOR WORKS -->
     <div id="lightbox-modal" class="fixed inset-0 z-[110] bg-pure-black/95 hidden items-center justify-center p-4 cursor-zoom-out" onclick="closeLightbox()">
         <div class="relative max-w-4xl max-h-[85vh] flex flex-col items-center gap-4" onclick="event.stopPropagation()">
-            <button onclick="closeLightbox()" class="absolute -top-12 right-0 text-on-background hover:text-[#0ea5e9] p-2 bg-surface-container border border-border-steel rounded-lg flex items-center justify-center focus:outline-none" aria-label="Cerrar Lightbox">
+            <button onclick="closeLightbox()" class="absolute -top-12 right-0 text-on-background hover:text-[#EA580C] p-2 bg-surface-container border border-border-steel rounded-lg flex items-center justify-center focus:outline-none" aria-label="Cerrar Lightbox">
                 <span class="material-symbols-outlined text-2xl">close</span>
             </button>
             <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[75vh] object-contain border border-border-steel rounded shadow-2xl"/>
@@ -974,6 +1006,7 @@
             }
         }
 
+        // Close Sector Modal
         function closeSectorModal(sector) {
             const modal = document.getElementById(`modal-${sector}`);
             if (modal) {
